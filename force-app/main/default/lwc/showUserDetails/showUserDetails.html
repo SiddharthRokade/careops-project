@@ -1,0 +1,16 @@
+<template>
+ <lightning-card title="Conditional Rendering " icon-name="utility:preview">
+    <div class="slds-p-around_medium">  
+       Name: Siddharth
+
+Role: Salesforce Developer
+
+Location: India
+<lightning-button label="hide User Details" onclick={hideUserDetails}></lightning-button>
+<template if:true={showUserDetails}>
+   <p>Name: Siddhart</p>
+  <p>Role: Salesforce Developer</p>
+  <p>Location: India</p>
+</template>
+</div> </lightning-card>
+</template>

@@ -1,0 +1,6 @@
+<template>
+    <lightning-input type="text" label="your name" value={userName} onchange={handleNameChange}></lightning-input>
+    <lightning-button label="Greet Me" onclick={handleGreet}></lightning-button>
+    <lightning-button label="Reset" onclick={handleReset} class="slds-m-left_small"></lightning-button>
+    <p>{greeting}</p>
+</template>

@@ -1,0 +1,30 @@
+<template>
+    <lightning-card title="Area Of Shapes">
+        <lightning-layout multiple-rows="true">
+            
+            <lightning-layout-item size="12" padding="around-middle">
+                <lightning-input type="number" label="side Of Square" onchange={HandleSide}></lightning-input>
+            </lightning-layout-item>
+            
+            <lightning-layout-item size="12" padding="around-middle">
+                <lightning-input type="number" label="height Of rectangle" onchange={HandleHeight}></lightning-input>
+            </lightning-layout-item>
+            
+            <lightning-layout-item size="12" padding="around-middle">
+                <lightning-input type="number" label="width Of rectangle" onchange={HandleWidth}></lightning-input>
+            </lightning-layout-item>
+
+            <lightning-layout-item size="12" padding="around-middle">
+                <lightning-button-group>
+                    <lightning-button label="Square" onclick={CalculateSqArea} class="square"></lightning-button>
+                    <lightning-button label="Rectangle" onclick={CalculateRecArea} class="rectangle"></lightning-button>
+                </lightning-button-group>
+            </lightning-layout-item>
+
+            <lightning-layout-item size="12" padding="around-middle">
+                <lightning-formatted-text value={currentOutput}></lightning-formatted-text>
+            </lightning-layout-item>
+
+        </lightning-layout>
+    </lightning-card>
+</template>

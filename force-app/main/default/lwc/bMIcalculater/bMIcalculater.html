@@ -1,0 +1,18 @@
+<template>
+    <lightning-card title="BMI calculator" class="card">
+      <lightning-layout multiple-rows="true">
+        <lightning-layout-item size="12" padding="around-middle">
+          <lightning-input type="number" label="enter height" onchange={HandleHeight}></lightning-input>
+        </lightning-layout-item>
+          <lightning-layout-item size="12" padding="around-middle">
+          <lightning-input type="number" label="enter weight" onchange={Handleweight}></lightning-input>
+        </lightning-layout-item>
+         <lightning-layout-item size="12" padding="around-middle">
+          <lightning-button label="BMI " onclick={CalculateBMI} class="Bbutton"></lightning-button>
+        </lightning-layout-item>
+         <lightning-layout-item size="12" padding="around-middle">
+          <lightning-formatted-text value={currentOutput}></lightning-formatted-text>
+        </lightning-layout-item>
+      </lightning-layout>
+    </lightning-card>
+</template>

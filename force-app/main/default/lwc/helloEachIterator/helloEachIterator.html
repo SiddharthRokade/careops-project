@@ -1,0 +1,14 @@
+<template>
+   <lightning-card title="HelloEachIterator">
+      <ul>
+        <template iterator:it={Contacts}>
+          <li key = {it.value.ID}>
+            <div if:true={it.first} class="first"></div>
+            <p>{it.value.Name} - {it.value.Title}</p>
+             <div if:true={it.last} class="last"></div>
+          </li>
+        </template>
+      </ul>
+    
+   </lightning-card>
+</template>

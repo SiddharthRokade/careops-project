@@ -1,0 +1,25 @@
+<template>
+   <lightning-card title="Simple interest">
+    <lightning-layout-item size="12" padding="arround-medium">
+      <lightning-input type="number" label="Enter Principle ammount" onchange={principleHandler}></lightning-input>
+    </lightning-layout-item>
+    <lightning-layout-item size="12" padding="arround-medium">
+      <lightning-input type="number" label="Enter Rate of interest" onchange={RateHandler}></lightning-input>
+    </lightning-layout-item>
+    <lightning-layout-item size="12" padding="arround-medium">
+      <lightning-input type="number" label="Enter year" onchange={yearHandler}></lightning-input>
+    </lightning-layout-item>
+
+    <lightning-layout-item size="12" padding="arround-medium">
+      <lightning-button-group>
+        <lightning-button label="SI" 
+        icon-position="middle"
+        onclick={SIHandler}></lightning-button>
+      </lightning-button-group>
+    </lightning-layout-item>
+    <lightning-layout-item size="12" padding="arround-medium">
+      <lightning-formatted-text value={currentOutput}></lightning-formatted-text>
+    </lightning-layout-item>
+   </lightning-card>
+
+</template>

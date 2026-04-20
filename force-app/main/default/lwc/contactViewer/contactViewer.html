@@ -1,0 +1,12 @@
+<template>
+    <lightning-card title="Contact details" >
+      <template if:true={contactRecord.data}>
+        <p>Name:{contactRecord.data.fields.Name.value}</p>
+        <p>Email:{contactRecord.data.fields.Email.value}</p>
+        <p>Phone:{contactRecord.data.fields.Phone.value}</p>
+      </template>
+      <template if:true = {contactRecord.error}>
+        <p>Error Loading contact </p>
+      </template>
+    </lightning-card>
+</template>
